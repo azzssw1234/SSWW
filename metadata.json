@@ -1,0 +1,5 @@
+{
+  "name": "Educational Image & Video Generator (Arabic)",
+  "description": "An application that generates educational images and videos based on user prompts using the Gemini API. The user interface is in Arabic and supports RTL.",
+  "requestFramePermissions": []
+}
